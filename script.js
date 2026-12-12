@@ -5,6 +5,37 @@ $(document).ready(function () {
     updateAge();
 });
 
+document.addEventListener("DOMContentLoaded", () => {
+  const navbarMenu = document.getElementById("navbarNav");
+  const navbarToggle = document.getElementById("navbarToggle");
+
+  if (!navbarMenu || !navbarToggle) return;
+
+  const hideNavbarMenu = () => {
+    if (!navbarMenu.classList.contains("show")) return;
+
+    if (window.bootstrap?.Collapse) {
+      window.bootstrap.Collapse.getOrCreateInstance(navbarMenu).hide();
+    } else {
+      navbarMenu.classList.remove("show");
+      navbarToggle.setAttribute("aria-expanded", "false");
+    }
+  };
+
+  navbarMenu.querySelectorAll(".nav-link").forEach((link) => {
+    link.addEventListener("click", hideNavbarMenu);
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!navbarMenu.contains(event.target) && event.target !== navbarToggle) {
+      hideNavbarMenu();
+    }
+  });
+
+  const cvButton = document.querySelector('[data-bs-target="#cvModal"]');
+  cvButton?.addEventListener("click", hideNavbarMenu);
+});
+
 // Fonction updateAge
 function updateAge() {
     let val = $("#valeurAge").val();

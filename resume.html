@@ -15,12 +15,12 @@
 
 <body>
   
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <nav class="navbar navbar-dark bg-primary sticky-top">
     <div class="container-fluid">
       <a class="navbar-brand" href="index.html">
         <i class="bi bi-person-circle me-2"></i>Assem HSSINI
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <button class="navbar-toggler" id="navbarToggle" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
@@ -90,21 +90,22 @@
   </div>
 </section>
 
+  <div class="row g-4 mb-5">
     <!-- Section STUDENT REPRESENTATION -->
-<section id="student-representation" class="mb-5">
-  <h2 class="text-primary mb-4 border-bottom pb-2">
-    <i class="bi bi-people-fill me-2"></i>Student Representation
-  </h2>
-  <div class="card shadow-sm" style="max-width: 500px; margin: 0 auto;">
-    <div class="card-body text-center p-3">
+<section id="student-representation" class="col-md-6">
+  <div class="card h-100 shadow-sm">
+    <div class="card-body text-center p-3 d-flex flex-column">
+      <h2 class="h6 text-primary mb-2 border-bottom pb-2">
+        <i class="bi bi-people-fill me-2"></i>Student Representation
+      </h2>
       <a href="https://www.dfh-ufa.org/die-dfh/die-dfh-im-ueberblick/organisationsstruktur/gremien/studierendenvertreter?noredirect=de_DE" target="_blank" rel="noopener noreferrer">
-        <img src="logo_DFH-UFA_RGB_final.png" alt="Franco-German University Logo" class="img-fluid mb-3" style="max-height: 70px;">
+        <img src="logo_DFH-UFA_RGB_final.png" alt="Franco-German University Logo" class="img-fluid mb-2" style="max-height: 55px;">
       </a>
-      <p class="lead mb-3">I am the Student Representative at the UFA</p>
-      <h5 class="text-primary mb-2">Studierendenvertreter der DFH</h5>
-      <h5 class="text-primary mb-3">Représentant des étudiants de l'UFA</h5>
-      <hr class="my-3">
-      <div class="d-flex flex-column align-items-center gap-2">
+      <p class="lead mb-2 fs-6">I am the Student Representative at the UFA</p>
+      <h6 class="text-primary mb-1">Studierendenvertreter der DFH</h6>
+      <h6 class="text-primary mb-2">Représentant des étudiants de l'UFA</h6>
+      <hr class="my-2">
+      <div class="d-flex flex-column align-items-center gap-1 mt-auto">
         <a href="https://www.dfh-ufa.org" target="_blank" class="text-decoration-none text-muted" rel="noopener noreferrer">
           <i class="bi bi-globe me-1"></i> www.dfh-ufa.org
         </a>
@@ -117,24 +118,24 @@
 </section>
 
     <!-- Section NASA OPEN SCIENCE -->
-<section id="nasa-open-science" class="mb-5">
-  <h2 class="text-primary mb-4 border-bottom pb-2">
-    <i class="bi bi-rocket-takeoff-fill me-2"></i>NASA Open Science for Life in Space
-  </h2>
-  <div class="card shadow-sm" style="max-width: 500px; margin: 0 auto;">
-    <div class="card-body text-center p-3">
+<section id="nasa-open-science" class="col-md-6">
+  <div class="card h-100 shadow-sm">
+    <div class="card-body text-center p-3 d-flex flex-column">
+      <h2 class="h6 text-primary mb-2 border-bottom pb-2">
+        <i class="bi bi-rocket-takeoff-fill me-2"></i>NASA Open Science for Life in Space
+      </h2>
       <a href="https://awg.osdr.space/u/assem/summary" target="_blank" rel="noopener noreferrer">
-        <img src="LogoCertifs/OSLS-01_Logo_wl.png" alt="Open Science for Life in Space Logo" class="img-fluid mb-3" style="max-height: 120px;">
+        <img src="LogoCertifs/OSLS-01_Logo_wl.png" alt="Open Science for Life in Space Logo" class="img-fluid mb-2" style="max-height: 85px;">
       </a>
-      <h5 class="text-primary mb-3">Open Science for Life in Space</h5>
-      <p class="lead mb-3">NASA OSDR Working Groups</p>
-      <div class="d-flex flex-wrap justify-content-center gap-2 mb-3">
-        <span class="badge bg-primary fs-6">AIMLawg</span>
-        <span class="badge bg-primary fs-6">HardwareAWG</span>
-        <span class="badge bg-primary fs-6">BrainAWG</span>
+      <h6 class="text-primary mb-2">Open Science for Life in Space</h6>
+      <p class="lead mb-2 fs-6">NASA OSDR Working Groups</p>
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-2">
+        <span class="badge bg-primary">AIMLawg</span>
+        <span class="badge bg-primary">HardwareAWG</span>
+        <span class="badge bg-primary">BrainAWG</span>
       </div>
-      <hr class="my-3">
-      <div class="d-flex flex-column align-items-center gap-2">
+      <hr class="my-2">
+      <div class="d-flex flex-column align-items-center gap-1 mt-auto">
         <a href="https://awg.osdr.space/u/assem/summary" target="_blank" class="text-decoration-none text-muted" rel="noopener noreferrer">
           <i class="bi bi-link-45deg me-1"></i> View my profile
         </a>
@@ -145,6 +146,7 @@
     </div>
   </div>
 </section>
+  </div>
 
     <!-- Section Education -->
 <section id="education" class="mb-5">

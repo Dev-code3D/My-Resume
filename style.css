@@ -6,6 +6,49 @@
   --bs-primary-rgb: 79, 70, 229;
 }
 
+.navbar {
+  position: sticky;
+  z-index: 1030;
+}
+
+#student-representation .card,
+#nasa-open-science .card {
+  min-width: 0;
+  overflow: hidden;
+}
+
+#student-representation h2,
+#nasa-open-science h2 {
+  min-height: 2.4em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#navbarNav {
+  position: absolute;
+  top: 100%;
+  right: 1rem;
+  width: min(320px, calc(100vw - 2rem));
+  max-height: calc(100vh - 5rem);
+  overflow-y: auto;
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background: var(--bs-primary);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.18);
+}
+
+#navbarNav .nav-link {
+  border-radius: 0.35rem;
+  padding: 0.45rem 0.75rem;
+}
+
+#navbarNav .nav-link:hover,
+#navbarNav .nav-link:focus {
+  background: rgba(255, 255, 255, 0.12);
+}
+
 /* 2. Effet de survol */
 .card, .list-group-item {
   transition: background-color 0.2s ease;
