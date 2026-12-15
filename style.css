@@ -25,6 +25,26 @@
   justify-content: center;
 }
 
+.masterlens-project {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.masterlens-logo {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  object-fit: contain;
+  border-radius: 0.5rem;
+}
+
+.masterlens-details {
+  flex: 1;
+  min-width: 0;
+}
+
 .footer-qr-trigger {
   border: 0;
   padding: 0.75rem;
