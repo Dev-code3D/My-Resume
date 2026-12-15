@@ -191,6 +191,11 @@
   color: #A6CE39;
 }
 
+.bg-color-green {
+  background-color: #3ecf8e;
+  color: #1f2937;
+}
+
 /* Certification badge logos */
 
 .badge-logo {
